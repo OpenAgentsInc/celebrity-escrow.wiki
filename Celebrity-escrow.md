@@ -14,12 +14,14 @@
 - contract text  
 - fee for escrow if he gets involved (optional) 10% or 2ksats  
 
-## TODO:   
+## TODO/MISC:   
 
-- html form   
-- host/publish form (buy kink it up) s3 bucket (cloudflate github pages)   
-- website has a set of "standard" nostr relays it uses   
-- we show what they are.   alice/bob should just use one for now (to make it easier, later v2 we can do some clever discovery stuff)  
+- alice "start contract" html form
+- bob "accept contract / view contract state" html page
+- escrow "view current contract state" page
+- host + publish form (buy a name & link it up) (s3 bucket + cloudfront) or (cloudflare + github pages)   
+- for now website has a set of "standard" nostr relays it uses.   we show what they are.   alice/bob should just use one for now (to make it easier, later v2 we can do some clever discovery stuff)  
+
 
 ## ALICE VISITS
 
