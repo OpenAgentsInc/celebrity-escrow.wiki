@@ -103,3 +103,18 @@ bob_escrow_psbt:
  - encrypts a contact-details message with psbt and posts to kind 3334 with an e tag of the original event id
  - sends a DM to alice so she can co-sign with a link to the same 3333 "event id" page
 
+
+```
+function escrowAlertWinner({
+escrow_nsec:
+event_id:
+})
+```
+ - sends 2 DM's one to alice and one to bob letting them know a winner was selected 
+ - same standard link to the 3333 web page url, from alice/bob's perspective
+ - on that page, mempool api will be used to verify what winner was chosen
+
+
+
+
+
