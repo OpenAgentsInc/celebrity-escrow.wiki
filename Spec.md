@@ -73,7 +73,7 @@
  - what my cut is of the contract is, if i choose to "decide on it"
 
 
-## SDX
+## SDK
 
 Nostr part of the sdk:
 
