@@ -71,3 +71,33 @@
  - give to alice (nostr profile)  
  - give to bob (nostr profile)  
  - what my cut is of the contract is, if i choose to "decide on it"
+
+
+## SDX
+
+Nostr part of the sdk:
+
+```
+function createContract({
+alice_nsec:
+alice_pub:
+bob_pub:
+escrow_pub:
+alice_sats:
+bob_sats:
+escrow_sats:
+contract_text:
+alice_bob_psbt:
+alice_escrow_psbt:
+})
+```
+
+
+```
+function acceptContract({
+bob_nsec:
+event_id:
+bob_escrow_psbt:
+})
+```
+
