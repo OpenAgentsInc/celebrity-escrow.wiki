@@ -91,7 +91,9 @@ alice_bob_psbt:
 alice_escrow_psbt:
 })
 ```
-
+ - encrypt with symmetric key
+ - sends DM to bob and alice with link + symmetric key
+ - whole contract lives in a tag
 
 ```
 function acceptContract({
@@ -100,4 +102,12 @@ event_id:
 bob_escrow_psbt:
 })
 ```
+ - sends a dm to alice so she can co-sign
 
+```
+function escrowAlertWinner({
+escrow_nsec:
+event_id:
+bob_escrow_psbt:
+})
+```
