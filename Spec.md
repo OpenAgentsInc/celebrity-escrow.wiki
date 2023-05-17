@@ -1,5 +1,3 @@
- Here is the markdown format:
-
 # Celebrity escrow 
 
 ## uses mempool.space api  
