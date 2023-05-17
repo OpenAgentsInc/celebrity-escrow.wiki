@@ -91,8 +91,9 @@ alice_bob_psbt:
 alice_escrow_psbt:
 })
 ```
- - encrypts a contract-details message with symmetric key and posts an event encrypted with that key to kind 3333
- - sends DM to bob and alice with a description, link to website with the 3333 event id, symmetric key to view the details 
+ - encrypts a contract-details message with and posts an event encrypted with ecdh (alice priv * bob pub) to kind 3333
+ - returns link to website with the 3333 event id
+
 ```
 function acceptContract({
 bob_nsec:
@@ -101,7 +102,7 @@ bob_escrow_psbt:
 })
 ```
  - encrypts a contact-details message with psbt and posts to kind 3334 with an e tag of the original event id
- - sends a DM to alice so she can co-sign with a link to the same 3333 "event id" page
+ - show a link and say please send this to alice
 
 
 ```
