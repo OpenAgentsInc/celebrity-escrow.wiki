@@ -1,4 +1,4 @@
-# Celebrity escrow 
+# Libs
 
 -  uses mempool.space api  
 -  uses nostr
