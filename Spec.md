@@ -91,10 +91,9 @@ alice_bob_psbt:
 alice_escrow_psbt:
 })
 ```
- - encrypt with symmetric key
- - sends DM to bob and alice with link + symmetric key
- - whole contract lives in a tag
-
+ - encrypts a contract-details message with symmetric key and posts an event encrypted with that key
+ - sends DM to bob and alice with a description, link, symmetric key to view the details
+ 
 ```
 function acceptContract({
 bob_nsec:
