@@ -107,6 +107,8 @@ bob_escrow_psbt:
  - (tbd) can dm alice directly if we can look up her profile
 
 
+(TBD)
+
 ```
 function escrowAlertWinner({
 escrow_nsec:
