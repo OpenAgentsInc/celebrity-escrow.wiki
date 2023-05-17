@@ -93,6 +93,7 @@ alice_escrow_psbt:
 ```
  - encrypts a contract-details message with and posts an event encrypted with ecdh (alice priv * bob pub) to kind 3333
  - returns link to website with the 3333 event id
+ - (tbd) can dm bob directly if we can look up his profile
 
 ```
 function acceptContract({
@@ -103,6 +104,7 @@ bob_escrow_psbt:
 ```
  - encrypts a contact-details message with psbt and posts to kind 3334 with an e tag of the original event id
  - show a link and say please send this to alice
+ - (tbd) can dm alice directly if we can look up her profile
 
 
 ```
