@@ -1,0 +1,58 @@
+Celebrity escrow
+uses mempool.space api 
+uses nostr
+uses taprootjs (cuz it will have paths later)
+INPUTS TO CONTRACT
+alice npub
+bob npub
+escrow npub
+alice sats at stake
+bob sats at stake
+contract text
+fee for escrow if he gets involved (optional) 10% or 2ksats
+TODO:
+- html form
+- host/publish form (buy kink it up) s3 bucket (cloudflate github pages)
+- website has a set of "standard" nostr relays it uses
+- we show what they are.   alice/bob should just use one for now (to make it easier, later v2 we can do some clever discovery stuff)
+ALICE VISITS
+- create the multisig address
+   - shax(contract text) + epub
+   - bitcoinjs
+       (V2: or taprootjs if we want to deal with the time lock spending path condition of bet never happened)
+- shove whole contract into nostr event 
+  - nip + celeb escrow
+  - json blob of the 6 inputs - ptags as the content
+  - p tags alice, bob + escrow
+  - event id, make 3 urls out of it
+  - bookmark this page ( alice's page)
+  - share this with bob
+  - share this with alice
+  - share this with escrow as necessary
+- stake is 10k sats
+ - sign a tx that has 5ks of her own and 5k of anypay and 10k as an output to her
+ - sign a tx that is ecrow + alice to alice 
+ - goes into the nostr event
+ - alice needs a button saying bob won
+      
+BOB visits the page ( bobs page)
+ - sees the same payment address
+ - alice has already deposited her share (green check)
+ - enter his key
+ - sign a tx that is alice + bob to bob
+ - sign a tx that is ecrow + bob to bob
+ - new event and publish to nostr
+ - e tag references alices original event
+ - bob also sees the escrow url
+ - bob needs a button saying alice won
+- make a page that takes event id and participant id and shows
+ - the contract from their perspective
+ - bitcoin address to pay to
+ - whether it's been paid (mempool.space api)
+- ESCROW visits his link
+ - text explining what this whole thing is
+ - contract text
+ - give to alice (nostr profile) 
+ - give to bob (nostr profile)
+ - what my cut is of the contract
+We'll add alby later, no pasting private keys!
